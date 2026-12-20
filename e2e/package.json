@@ -1,0 +1,7 @@
+{
+  "name": "task-manager-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node e2e.mjs" },
+  "devDependencies": { "@sparticuz/chromium": "^131.0.0", "puppeteer-core": "^23.0.0" }
+}

@@ -1,0 +1,8 @@
+> task-manager-backend@1.0.0 init-db
+> node scripts/initDb.js
+
+Connected to database "taskmanager_e2e"
+Collections: tasks, users
+User indexes: _id_, email_1
+Task indexes: _id_, user_1
+Database initialised.
